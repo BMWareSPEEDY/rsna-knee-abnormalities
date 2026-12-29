@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.idea/
+.ipynb_checkpoints/
+*.csv
+!true_targets.csv
+*.log
